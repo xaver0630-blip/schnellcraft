@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "schnellcraft",
+  "version": "${version}",
+  "name": "Schnellcraft",
+  "description": "Clientseitig: Eisen-Trade per Taste und automatisches Shift-Klick-Crafting.",
+  "authors": ["Schnellcraft"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["schnellcraft.SchnellcraftClient"]
+  },
+  "mixins": ["schnellcraft.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

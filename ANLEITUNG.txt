@@ -1,0 +1,21 @@
+JAR OHNE PROGRAMMIEREN BAUEN LASSEN (GitHub, kostenlos)
+
+1. Konto auf github.com anlegen (falls noch keins da ist) und einloggen.
+2. Oben rechts auf "+" -> "New repository". Name: schnellcraft. "Create repository".
+3. Auf der leeren Repo-Seite: "uploading an existing file" anklicken.
+4. Diese ZIP auf dem PC entpacken. Den GESAMTEN Inhalt des Ordners "schnellcraft"
+   (inklusive des versteckten Ordners ".github") in das Browserfenster ziehen.
+   Tipp: Im Datei-Explorer "Versteckte Elemente anzeigen" einschalten, sonst fehlt .github.
+5. Unten "Commit changes" klicken.
+6. Oben auf den Reiter "Actions". Der Lauf "Jar bauen" startet von selbst (ca. 3-5 Minuten).
+   Falls nichts startet: links "Jar bauen" -> "Run workflow".
+7. Wenn der Lauf einen gruenen Haken hat: anklicken, unten bei "Artifacts"
+   "schnellcraft-jar" herunterladen, ZIP entpacken.
+8. Die Datei schnellcraft-1.0.0.jar in den Mods-Ordner legen (Fabric Loader 0.19.3
+   und Fabric API 0.161.2+26.2 muessen dort bzw. im Spiel vorhanden sein).
+
+Bei rotem Kreuz: den Lauf anklicken und mir die Fehlermeldung (Text kopieren) schicken.
+
+BEDIENUNG
+- Villager oeffnen, R druecken (Taste unter Optionen -> Steuerung -> Schnellcraft aenderbar).
+- Rezeptbuch (Werkbank/Inventar): Shift-Klick auf ein Rezept.

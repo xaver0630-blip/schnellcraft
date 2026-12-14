@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "schnellcraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MultiPlayerGameModeMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
